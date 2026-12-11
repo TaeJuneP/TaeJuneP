@@ -46,10 +46,3 @@ AI와 자동화로 일하는 방식을 바꾸는 일에 관심이 많습니다.
 #### 🌐 번역가·운영자 업무 도구 — 프론트엔드 겸 TPM
 - 번역 작업 대시보드, 번역가 정산 시스템, 번역가 내부 채팅 기획과 구현
 - 번역 에디터의 속도와 사용성 개선
-
-## 📌 Side Projects
-
-| 프로젝트 | 설명 | 스택 |
-|---|---|---|
-| [figma-css-diff](https://github.com/TaeJuneP/figma-css-diff) | Figma 시안 값과 실제 페이지의 CSS를 요소 단위로 비교해 어긋난 값을 숫자로 알려 주는 디자인 검수 도구 | TypeScript, Playwright, Vitest |
-| [fe-security-lab](https://github.com/TaeJuneP/fe-security-lab) | 보안 헤더와 쿠키 설정을 자동으로 점검하는 CLI, CI에서 배포 전 차단 가능 | TypeScript, Node.js, Vitest |
